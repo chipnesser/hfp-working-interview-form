@@ -1,0 +1,17 @@
+{
+  "name": "HFP Working Interview Form",
+  "short_name": "HFP Interview",
+  "description": "Staff-facing working interview form for Hospitality Futurism Prototype.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fffdf8",
+  "theme_color": "#ffd4e5",
+  "icons": [
+    {
+      "src": "./app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

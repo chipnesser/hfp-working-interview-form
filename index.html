@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffd4e5">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="HFP Interview">
+  <title>HFP Working Interview Form</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="app-icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero-card">
+      <div>
+        <p class="eyebrow">Hospitality Futurism Prototype</p>
+        <h1>Working Interview Form</h1>
+        <p class="hero-copy">
+          A quick staff-facing read for working interview candidates. Built for iPad taps,
+          clean notes, and a future handoff to the Employee Profile Spine.
+        </p>
+      </div>
+      <aside class="pulse-card" aria-label="Form status">
+        <span class="pulse-dot"></span>
+        <strong id="completion-score">0% complete</strong>
+        <small>Local draft only</small>
+      </aside>
+    </header>
+
+    <form id="interview-form" class="form-stack">
+      <section class="panel pastel-identity">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Candidate Basics</p>
+            <h2>Who Are We Watching?</h2>
+          </div>
+          <span class="soft-chip">Staff input</span>
+        </div>
+        <div class="field-grid">
+          <label>
+            Candidate name
+            <input id="candidate-name" name="candidateName" type="text" autocomplete="off" placeholder="First and last name">
+          </label>
+          <label>
+            Date
+            <input id="interview-date" name="interviewDate" type="date">
+          </label>
+          <label>
+            Evaluator
+            <input id="evaluator-name" name="evaluatorName" type="text" autocomplete="off" placeholder="Your name">
+          </label>
+          <label>
+            Shift / service
+            <input id="shift-label" name="shiftLabel" type="text" autocomplete="off" placeholder="Brunch, dinner, training block...">
+          </label>
+        </div>
+        <fieldset class="choice-block">
+          <legend>Station observed</legend>
+          <div class="pill-row" data-choice-group="stations">
+            <label><input type="checkbox" name="station" value="server"> <span>Server</span></label>
+            <label><input type="checkbox" name="station" value="expo"> <span>Expo</span></label>
+            <label><input type="checkbox" name="station" value="kitchen"> <span>Kitchen</span></label>
+            <label><input type="checkbox" name="station" value="bar"> <span>Bar</span></label>
+          </div>
+        </fieldset>
+      </section>
+
+      <section class="panel pastel-stations">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Station Read</p>
+            <h2>What Did They Do?</h2>
+          </div>
+          <span id="station-average" class="score-badge">No score yet</span>
+        </div>
+        <div id="station-scores" class="score-grid"></div>
+      </section>
+
+      <section class="panel pastel-personality">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Personality Read</p>
+            <h2>How Did It Feel To Work With Them?</h2>
+          </div>
+          <span id="personality-average" class="score-badge">No score yet</span>
+        </div>
+        <div id="personality-scores" class="score-grid"></div>
+      </section>
+
+      <section class="panel pastel-flags">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Meta Impressions</p>
+            <h2>Fast Signals</h2>
+          </div>
+          <span class="soft-chip">Circle all that apply</span>
+        </div>
+        <div class="flag-grid">
+          <fieldset class="choice-block">
+            <legend>Quick flags</legend>
+            <div class="pill-row flags">
+              <label><input type="checkbox" name="quickFlag" value="low_awareness"> <span>Low awareness</span></label>
+              <label><input type="checkbox" name="quickFlag" value="no_urgency"> <span>No urgency</span></label>
+              <label><input type="checkbox" name="quickFlag" value="defensive"> <span>Defensive</span></label>
+              <label><input type="checkbox" name="quickFlag" value="overly_familiar"> <span>Overly familiar</span></label>
+              <label><input type="checkbox" name="quickFlag" value="low_effort"> <span>Low effort</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="choice-block">
+            <legend>Standouts</legend>
+            <div class="pill-row flags positive">
+              <label><input type="checkbox" name="standout" value="natural_hospitality"> <span>Natural hospitality</span></label>
+              <label><input type="checkbox" name="standout" value="fast_learner"> <span>Fast learner</span></label>
+              <label><input type="checkbox" name="standout" value="great_energy"> <span>Great energy</span></label>
+              <label><input type="checkbox" name="standout" value="calm_under_pressure"> <span>Calm under pressure</span></label>
+            </div>
+          </fieldset>
+        </div>
+      </section>
+
+      <section class="panel pastel-notes">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Notes</p>
+            <h2>What Should Managers Know?</h2>
+          </div>
+          <span class="soft-chip">Short is good</span>
+        </div>
+        <div class="field-grid notes-grid">
+          <label>
+            What stood out?
+            <textarea id="stood-out" name="stoodOut" placeholder="A specific moment, habit, or interaction you noticed."></textarea>
+          </label>
+          <label>
+            What needs follow-up?
+            <textarea id="follow-up" name="followUp" placeholder="Anything a manager should verify before hiring."></textarea>
+          </label>
+          <label>
+            Would you want to work a full shift with them?
+            <select id="full-shift" name="fullShift">
+              <option value="">Choose one</option>
+              <option value="yes">Yes</option>
+              <option value="maybe">Maybe</option>
+              <option value="no">No</option>
+            </select>
+          </label>
+          <label>
+            Confidence
+            <select id="confidence" name="confidence">
+              <option value="">Choose one</option>
+              <option value="high">High</option>
+              <option value="medium">Medium</option>
+              <option value="low">Low</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <section class="panel recommendation-panel">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Recommendation</p>
+            <h2>Hiring Read</h2>
+          </div>
+          <span id="overall-average" class="score-badge">No score yet</span>
+        </div>
+        <fieldset class="choice-block recommendation-choice">
+          <legend>Recommendation</legend>
+          <div class="pill-row recommendation-row">
+            <label><input type="radio" name="recommendation" value="strong_yes"> <span>Strong Yes</span></label>
+            <label><input type="radio" name="recommendation" value="yes"> <span>Yes</span></label>
+            <label><input type="radio" name="recommendation" value="support_role_first"> <span>Yes, support role first</span></label>
+            <label><input type="radio" name="recommendation" value="maybe"> <span>Maybe</span></label>
+            <label><input type="radio" name="recommendation" value="no"> <span>No</span></label>
+          </div>
+        </fieldset>
+        <p id="local-record-count" class="local-record-count">0 local records saved on this device.</p>
+        <div class="action-row">
+          <button class="primary-btn" type="button" id="save-local-record">Save Local Record</button>
+          <button class="primary-btn" type="button" id="copy-json">Copy JSON</button>
+          <button class="secondary-btn" type="button" id="download-json">Download JSON</button>
+          <button class="secondary-btn" type="button" id="export-local-records">Export All Local Records</button>
+          <button class="ghost-btn" type="reset">Clear Form</button>
+        </div>
+        <details class="data-preview">
+          <summary>Preview future spine payload</summary>
+          <pre id="payload-preview">{}</pre>
+        </details>
+      </section>
+    </form>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

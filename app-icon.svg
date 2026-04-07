@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="HFP Working Interview">
+  <rect width="512" height="512" rx="116" fill="#fffdf8"/>
+  <circle cx="148" cy="150" r="86" fill="#d9d1ff"/>
+  <circle cx="354" cy="148" r="86" fill="#c7f4de"/>
+  <circle cx="144" cy="362" r="86" fill="#ffd3bc"/>
+  <circle cx="356" cy="362" r="86" fill="#ffd4e5"/>
+  <path d="M134 262h244" stroke="#2a2937" stroke-width="34" stroke-linecap="round"/>
+  <path d="M256 140v244" stroke="#2a2937" stroke-width="34" stroke-linecap="round"/>
+  <path d="M188 258l44 44 96-104" fill="none" stroke="#2a2937" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
